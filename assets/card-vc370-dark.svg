@@ -33,7 +33,7 @@
     </mask>
     <clipPath id="glassClip"><rect x="12" y="8" width="396" height="212" rx="20"/></clipPath>
     <style>
-      .sheen { animation: sheen 9s ease-in-out infinite; animation-delay: 3s; }
+      .sheen { animation: sheen 9s ease-in-out infinite; animation-delay: 6s; }
       @keyframes sheen { 0%, 55% { transform: translateX(-396px) } 100% { transform: translateX(396px) } }
       .name { font: 600 22px Poppins,'Avenir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif; fill: #FAFAFA; }
       .tagline { font: 500 13px Poppins,'Avenir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif; fill: #1DB954; }

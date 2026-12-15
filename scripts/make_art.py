@@ -17,8 +17,8 @@ from zoneinfo import ZoneInfo
 ROLES = [
     "Software Engineer",
     "Building RockyGPT",
-    "Retrieval systems + evals",
-    "Next.js · TypeScript · Python",
+    "Full-Stack · Cloud · AI",
+    "TypeScript · Python · AWS",
 ]
 CYCLE = 16  # seconds for one pass through every role
 CHAR_W = 0.6  # monospace character width, as a share of the font size
@@ -103,8 +103,16 @@ PROJECTS = [
         "slug": "rockygpt",
         "name": "RockyGPT",
         "tagline": "Campus AI assistant",
-        "about": "Answers Ramapo questions on dining, events, transit, and housing, citing a source for every answer. Tuned on 2,200+ scored queries.",
-        "tags": ["Next.js", "TypeScript", "PostgreSQL", "pgvector"],
+        "about": "Source-grounded Ramapo assistant with an int8 vector index, LadybugDB graph, 2,100+ tests, and dual-grader evals.",
+        "tags": ["Python", "FastAPI", "Next.js", "PostgreSQL"],
+        "live": True,
+    },
+    {
+        "slug": "scorebitez",
+        "name": "ScoreBiteZ",
+        "tagline": "Restaurant deals · iOS App Store",
+        "about": "Shipped to the iOS App Store. Tracks local food deals with Redis write locking and daily Gemini verification.",
+        "tags": ["React Native", "Expo", "TypeScript", "Redis"],
         "live": True,
     },
     {
@@ -113,6 +121,14 @@ PROJECTS = [
         "tagline": "Runner-up · HackRamapo 2026",
         "about": "Two-player webcam game you play with hand and eye gestures, with real-time matches and server-checked scoring.",
         "tags": ["TypeScript", "MediaPipe", "Three.js", "Socket.IO"],
+        "live": False,
+    },
+    {
+        "slug": "job-tracker",
+        "name": "Job Tracker",
+        "tagline": "Career analytics & parsing",
+        "about": "Full-stack tracker with Supabase RLS, outcome analytics, and a server-side job-posting and resume parser.",
+        "tags": ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
         "live": False,
     },
     {

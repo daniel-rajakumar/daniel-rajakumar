@@ -10,23 +10,26 @@
   <a href="https://www.danielrajakumar.com/text"><img alt="Message me" src="https://img.shields.io/badge/Message_me-202022?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzFEQjk1NCIgZD0iTTEyIDNDNi40OCAzIDIgNi44IDIgMTEuNWMwIDIuNCAxLjE3IDQuNTYgMy4wNiA2LjFMNC4yIDIxLjNhLjUuNSAwIDAgMCAuNzMuNTVsNC4xMi0yLjJjLjk0LjI0IDEuOTMuMzUgMi45NS4zNSA1LjUyIDAgMTAtMy44IDEwLTguNVMxNy41MiAzIDEyIDN6Ii8%2BPC9zdmc%2B"></a>
 </p>
 
-I build full-stack web apps in TypeScript and Next.js, lately with a focus on retrieval systems and the tests that keep them honest.
+I build full-stack, cloud, and applied AI software in TypeScript, Python, Next.js, PostgreSQL, and AWS.
 
-- 🎓 B.S. in Computer Science, Ramapo College of New Jersey (2026)
-- 💼 Software engineering intern at **dsm-firmenich**, where I built and launched an internal assessment platform as the sole developer
-- 🤖 Building **[RockyGPT](https://rockygpt.danielrajakumar.com)**, a campus assistant for Ramapo that answers with linked sources
+- 🎓 B.S. in Computer Science, Ramapo College of New Jersey (June 2026)
+- 💼 Software engineering intern at **dsm-firmenich** — sole developer of an internal assessment platform (Next.js, PostgreSQL, AWS CDK/ECS)
+- 🤖 Building **[RockyGPT](https://rockygpt.danielrajakumar.com)** (source-grounded campus AI assistant) and **[ScoreBiteZ](https://scorebitez.app)** (shipped to the iOS App Store)
 
 ## What I've built
 
 <p align="center">
 <a href="https://rockygpt.danielrajakumar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rockygpt-dark.svg"><img alt="RockyGPT, a campus AI assistant" src="assets/card-rockygpt-light.svg" width="49%"></picture></a>
+<a href="https://scorebitez.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scorebitez-dark.svg"><img alt="ScoreBiteZ, a restaurant deals iOS app" src="assets/card-scorebitez-light.svg" width="49%"></picture></a>
 <a href="https://github.com/daniel-rajakumar/Bubble-PoppAR"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bubble-poppar-dark.svg"><img alt="Bubble PoppAR, runner-up at HackRamapo 2026" src="assets/card-bubble-poppar-light.svg" width="49%"></picture></a>
+<a href="https://www.danielrajakumar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-job-tracker-dark.svg"><img alt="Job Tracker, career analytics and document parsing pipeline" src="assets/card-job-tracker-light.svg" width="49%"></picture></a>
 <a href="https://github.com/daniel-rajakumar/VC370"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vc370-dark.svg"><img alt="VC370, an assembler and emulator" src="assets/card-vc370-light.svg" width="49%"></picture></a>
 <a href="https://github.com/daniel-rajakumar/canoga-game"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-canoga-dark.svg"><img alt="Canoga Game, a dice-and-strategy board game" src="assets/card-canoga-light.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://rockygpt.danielrajakumar.com"><img alt="Try RockyGPT, live" src="https://img.shields.io/badge/Try_RockyGPT-live-1DB954?style=for-the-badge&labelColor=202022"></a>
+  <a href="https://scorebitez.app"><img alt="Try ScoreBiteZ, live" src="https://img.shields.io/badge/Try_ScoreBiteZ-live-1DB954?style=for-the-badge&labelColor=202022"></a>
   <a href="https://projects.canogagame.danielrajakumar.com"><img alt="Play Canoga Game, live" src="https://img.shields.io/badge/Play_Canoga_Game-live-1DB954?style=for-the-badge&labelColor=202022"></a>
 </p>
 
@@ -45,5 +48,5 @@ I build full-stack web apps in TypeScript and Next.js, lately with a focus on re
 
 ## Outside of code
 
-- Led Ramapo's Google Developer Student Club and organized the college's first DevFest
-- Founded Ramapo's Computer Science Club
+- Founding Lead of Ramapo's Google Developer Student Club (organized the college's first DevFest)
+- Founding President of Ramapo's Computer Science Club
